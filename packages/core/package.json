@@ -33,14 +33,14 @@
   },
   "dependencies": {
     "gifenc": "^1.0.3",
-    "@napi-rs/canvas": "^1.0.13"
+    "@napi-rs/canvas": "^1.2.1"
   },
   "optionalDependencies": {
     "@jsquash/webp": "^1.5.0"
   },
   "devDependencies": {
     "@types/node": "^26",
-    "bun-types": "^1.4.4"
+    "bun-types": "^1.4.5"
   },
   "keywords": [
     "sticker",
